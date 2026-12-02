@@ -19,16 +19,19 @@
         </extension>
     </addon>
 
-    <addon id="plugin.video.BHSXTREAM" version="1.0.7" name="[B] [COLOR white]Cine[/COLOR] [COLOR red]Mundo[/COLOR] [/B]" provider-name="Bryan">
+
+    <addon id="plugin.video.BHSXTREAM" version="1.0.8" name="[B] [COLOR white]Cine[/COLOR] [COLOR red]Mundo[/COLOR] [/B]" provider-name="Bryan">
         <requires>
             <import addon="xbmc.python" version="3.0.0"/>
-            <import addon="script.module.requests"/>
+            <import addon="script.module.requests" optional="true"/>
         </requires>
         <extension point="xbmc.python.pluginsource" library="addon.py">
             <provides>video</provides>
         </extension>
+        <extension point="xbmc.service" library="service.py" start="login" />
         <extension point="xbmc.addon.metadata">
             <summary lang="pt">Addon Xtream para Kodi baseado no Cine Mundo BHS</summary>
+            <description lang="pt">Addon de vídeo com histórico, continuar assistindo, pular introdução, próximo episódio automático, favoritos, ordenação, cache local e EPG na TV ao vivo. Versão 1.1.2: keep-alive de sessão + cache mais longo.</description>
             <platform>all</platform>
             <assets>
                 <icon>IMGs/icon.png</icon>
@@ -36,5 +39,3 @@
             </assets>
         </extension>
     </addon>
-
-</addons>
